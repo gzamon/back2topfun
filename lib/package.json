@@ -1,0 +1,66 @@
+{
+  "name": "back2topfun",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A beautiful, customizable scroll-to-top button component for React with multiple animation effects and themes",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "browser": "dist/index.umd.js",
+  "unpkg": "dist/index.umd.min.js",
+  "jsdelivr": "dist/index.umd.min.js",
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "rollup -c",
+    "build:watch": "rollup -c -w",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run clean && npm run build",
+    "dev": "rollup -c -w"
+  },
+  "keywords": [
+    "react",
+    "scroll-to-top",
+    "button",
+    "animation",
+    "framer-motion",
+    "tailwindcss",
+    "typescript",
+    "ui-component"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gzamon/back2topfun.git"
+  },
+  "homepage": "https://github.com/gzamon/back2topfun#readme",
+  "bugs": {
+    "url": "https://github.com/gzamon/back2topfun/issues"
+  },
+  "peerDependencies": {
+    "framer-motion": ">=6.0.0",
+    "react": ">=16.8.0",
+    "react-dom": ">=16.8.0"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.3.1"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^25.0.7",
+    "@rollup/plugin-node-resolve": "^15.2.3",
+    "@rollup/plugin-terser": "^0.4.4",
+    "@rollup/plugin-typescript": "^11.1.6",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "rollup": "^4.9.6",
+    "rollup-plugin-dts": "^6.1.0",
+    "rollup-plugin-peer-deps-external": "^2.2.4",
+    "rollup-plugin-postcss": "^4.0.2",
+    "typescript": "^5.3.3"
+  }
+}
