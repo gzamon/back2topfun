@@ -1,7 +1,7 @@
-# Back2Top.fun
 
 > _**Beautiful, customizable back-to-top buttons with stunning animations. Design that enhances user experience⚡**_
-
+<br>
+  <img src="./public/logo.png" alt="Back2Top.fun logo" />
 <div align="center">
   <br>
   <p align="left">
