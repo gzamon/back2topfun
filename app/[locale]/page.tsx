@@ -288,7 +288,7 @@ export default function Home() {
             {/* Stats */}
             <div className="grid grid-cols-3 gap-8 max-w-md mx-auto mb-12">
               <div className="text-center">
-                <div className="text-3xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">23+</div>
+                <div className="text-3xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">30+</div>
                 <div className="text-sm text-gray-600 font-medium">{t("app.stats1")}</div>
               </div>
               <div className="text-center">
