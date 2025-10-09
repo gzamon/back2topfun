@@ -12,6 +12,9 @@
     </br>
   </p>
   <br>
+  <img src="./public/capture_1.png" alt="Back2Top.fun capture" />
+  <img src="./public/capture_2.png" alt="Back2Top.fun capture" />
+  <img src="./public/capture_3.png" alt="Back2Top.fun capture" />
 </div>
 
 ---
